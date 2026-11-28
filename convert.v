@@ -4,7 +4,7 @@ module clitable
 pub fn table_from_structs[T](structs []T) Table {
 	mut columns := []Column{}
 	$for field in T.fields {
-		columns << Column.new(field.name, ?int(none))
+		columns << Column.new(field.name)
 	}
 	mut rows := []Row{}
 
@@ -21,7 +21,7 @@ pub fn table_from_structs[T](structs []T) Table {
 	}
 	return Table{
 		columns: columns
-		rows: rows
+		rows:    rows
 		padding: 1
 	}
 }

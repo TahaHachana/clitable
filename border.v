@@ -20,6 +20,7 @@ struct BorderStyle {
 	light_vertical_and_horizontal string
 }
 
+// Border selects the characters used to draw the table frame.
 pub enum Border {
 	square
 	rounded

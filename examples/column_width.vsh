@@ -14,3 +14,15 @@ table.add_row(['Bob', '24', 'Designer'])
 table.add_row(['Charlie', '29', 'Teacher'])
 
 clitable.print_table(table)
+
+// Output:
+// +---------+-----+-----------------+
+// | Name    | Age | Occupation      |
+// +---------+-----+-----------------+
+// | Alice   | 30  | Senior Software |
+// |         |     | Engineer        |
+// +---------+-----+-----------------+
+// | Bob     | 24  | Designer        |
+// +---------+-----+-----------------+
+// | Charlie | 29  | Teacher         |
+// +---------+-----+-----------------+

@@ -8,18 +8,18 @@ struct Person {
 
 persons := [
 	Person{
-		name: 'Alice'
-		age: 30
+		name:       'Alice'
+		age:        30
 		occupation: 'Engineer'
 	},
 	Person{
-		name: 'Bob'
-		age: 24
+		name:       'Bob'
+		age:        24
 		occupation: 'Designer'
 	},
 	Person{
-		name: 'Charlie'
-		age: 29
+		name:       'Charlie'
+		age:        29
 		occupation: 'Teacher'
 	},
 ]
