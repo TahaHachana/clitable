@@ -18,7 +18,8 @@ Pretty-print tables in the terminal from [V](https://vlang.io/).
 
 - Five border styles: square, rounded, ASCII, double and heavy
 - Fixed column widths with automatic wrapping, plus support for newlines inside cells
-- Correct alignment for accented letters and wide (CJK) characters
+- Correct alignment for accented letters and wide (CJK) characters in the terminal
+  (web fonts, such as GitHub's code blocks, may not draw CJK at exactly double width)
 - Print an array of structs directly, with one column per field
 - Render to a `string` with `table.str()` to log, write to a file or test the output
 
@@ -123,11 +124,13 @@ mut table := clitable.Table{
 ```
 
 ```
-┌──────────┬──────────┐
-│  City    │  Name    │
-├──────────┼──────────┤
-│  Zürich  │  日本語  │
-└──────────┴──────────┘
+┌──────────┬───────────────┐
+│  City    │  Country      │
+├──────────┼───────────────┤
+│  Zürich  │  Switzerland  │
+├──────────┼───────────────┤
+│  Kyoto   │  Japan        │
+└──────────┴───────────────┘
 ```
 
 ## Printing structs
